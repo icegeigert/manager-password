@@ -9,7 +9,7 @@ description = "Локальный менеджер паролей с шифро�
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
-authors = [{ name = "Живонидко В.Д., Кошелев Д.П., Рассолов Д.С, Шаварин В.А." }]
+authors = [{ name = "Живонидко В. Д., Кошелев Д. П., Рассолов Д. С., Шаварин В. А." }]
 keywords = ["password manager", "security", "sqlite", "cli", "tkinter"]
 dependencies = ["cryptography>=42.0"]
 
