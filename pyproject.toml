@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "password-manager"
+version = "1.0.0"
+description = "Локальный менеджер паролей с шифрованием, CLI и графическим интерфейсом"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Живонидко В.Д., Кошелев Д.П., Рассолов Д.С, Шаварин В.А." }]
+keywords = ["password manager", "security", "sqlite", "cli", "tkinter"]
+dependencies = ["cryptography>=42.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+mobile = ["kivy>=2.3"]
+
+[project.scripts]
+pm = "password_manager.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"
